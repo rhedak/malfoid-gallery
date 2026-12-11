@@ -566,7 +566,7 @@ entries:
     input: "input/2026-11-06-advent-11.yaml"
     image: "images/2026-11-06-advent-11.jpg"
     planned: 2026-12-11
-    posted:
+    posted: {date: 2026-12-11, x: "https://x.com/rhedak1/status/2131150022087704668"}
   - id: "2026-11-06-advent-12"
     title: "Advent day 12: snowy owl tower"
     created: 2026-11-06
@@ -748,7 +748,7 @@ entries:
     input: "input/2026-12-01-31days-11.yaml"
     image: "images/2026-12-01-31days-11.jpg"
     planned: 2026-12-11
-    posted:
+    posted: {date: 2026-12-11, x: "https://x.com/rhedak1/status/2131174742187229422"}
   - id: "2026-12-01-31days-12"
     title: "Day 12: Baking catastrophe"
     created: 2026-12-01
