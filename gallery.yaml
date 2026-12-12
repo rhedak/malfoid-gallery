@@ -573,7 +573,7 @@ entries:
     input: "input/2026-11-06-advent-12.yaml"
     image: "images/2026-11-06-advent-12.jpg"
     planned: 2026-12-12
-    posted:
+    posted: {date: 2026-12-12, x: "https://x.com/rhedak1/status/2131533963885965354"}
   - id: "2026-11-06-advent-13"
     title: "Advent day 13: carol music by piano"
     created: 2026-11-06
@@ -755,7 +755,7 @@ entries:
     input: "input/2026-12-01-31days-12.yaml"
     image: "images/2026-12-01-31days-12.jpg"
     planned: 2026-12-12
-    posted:
+    posted: {date: 2026-12-12, x: "https://x.com/rhedak1/status/2131554879575380050"}
   - id: "2026-12-01-31days-13"
     title: "Day 13: Mistletoe ambush"
     created: 2026-12-01
