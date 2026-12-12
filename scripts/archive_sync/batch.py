@@ -119,7 +119,8 @@ def candidates(malfoid_only):
 
 def cmd_next(args):
     if args.source == "mlists":
-        rows, creators_by_id = mlists_candidates(), {}
+        skip = set(args.exclude_creator or [])
+        rows, creators_by_id = [(k, w) for k, w in mlists_candidates() if w.get("creator") not in skip], {}
     else:
         rows, creators_by_id = candidates(args.malfoid_only)
     batch = rows[: args.size]
@@ -141,10 +142,11 @@ def cmd_next(args):
     ]
     for k, w in batch:
         c = creators_by_id.get(w.get("creator")) or {}
+        cname = c.get("name") or w.get("creator") or ""
         title = (w.get("title") or "").replace("|", "/")[:120]
         lines.append("| `%s` | %s | %s | %s | %s | %s |" % (
             k, w.get("date") or "", w.get("platform") or "", title,
-            (c.get("name") or "").replace("|", "/"), w.get("source") or ""))
+            cname.replace("|", "/"), w.get("source") or ""))
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     print("\n".join(lines))
@@ -189,6 +191,8 @@ def main(argv=None):
     p = sub.add_parser("next")
     p.add_argument("--size", type=int, default=25)
     p.add_argument("--malfoid-only", action="store_true")
+    p.add_argument("--exclude-creator", action="append",
+                   help="MalfoidLists only: skip this creator name (repeatable)")
     p.add_argument("--source", choices=["archive", "mlists"], default="archive",
                    help="archive (default) or mlists: MalfoidLists videos, creators not in the index first")
     p.set_defaults(fn=cmd_next)
