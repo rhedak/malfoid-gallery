@@ -34,7 +34,10 @@ import sync  # noqa: E402
 
 STATE = os.path.join(sync.DATA, "review-state.json")
 DECISIONS = {"add", "grey", "reject", "ignore", "check"}
-MALFOID = re.compile(r"malfoid|malfoy", re.I)
+# Wider than "malfoid|malfoy": Draco-named characters (Draconia, Dracaena, Dracilla, female Draco...)
+# are Malfoid content that often leaves the word out of the title. Male Draco and Drarry still
+# need rejecting by hand.
+MALFOID = re.compile(r"malfoid|malfoy|draco|draconi|dracaena|dracilla|dracia|drakonia|lady malfoy|female draco|gender ?bend", re.I)
 
 
 def load_state():
