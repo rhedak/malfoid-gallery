@@ -11,7 +11,7 @@ so it does not come back in the next batch:
   check   needs a closer check by hand; kept out of batches until someone changes it
 
 Commands:
-  python3 scripts/archive_sync/batch.py next [--size N] [--malfoid-only]
+  python3 scripts/archive_sync/batch.py next [--size N] [--malfoid-only] [--source archive|mlists]
       Write the next batch of unreviewed candidates to data/batch-YYYY-MM-DD-NNN.md and print it.
   python3 scripts/archive_sync/batch.py record FILE
       Record decisions from FILE (or - for stdin), one per line: key|decision|note
@@ -58,6 +58,42 @@ def key_for(work):
     return sync.key_of(work.get("source")) or ("archive:" + str(work.get("id")))
 
 
+MLISTS = os.path.join(sync.DATA, "malfoidlists-videos.json")
+
+
+def mlists_candidates():
+    """MalfoidLists videos on YouTube that are not in the index by video ID and not yet decided.
+
+    Creators with no index entry by name come first, then creators already listed.
+    """
+    import yaml
+    with open(MLISTS, encoding="utf-8") as f:
+        videos = json.load(f)
+    idx = sync.index_keys()
+    names = set()
+    for path in sync.SOURCES:
+        with open(path, encoding="utf-8") as f:
+            for w in (yaml.safe_load(f) or {}).get("works") or []:
+                names.add(str(w.get("creator") or "").lower())
+                names.add(str(w.get("title") or "").lower())
+    state = load_state()
+    out = []
+    for v in videos:
+        if v.get("platform") != "youtube" or not v.get("external_id"):
+            continue
+        k = "yt:" + v["external_id"]
+        if k in idx or k in state:
+            continue
+        author = v.get("author")
+        cname = (author.get("name") if isinstance(author, dict) else str(author or "")) or ""
+        listed = cname.lower() in names
+        w = {"title": v.get("title"), "date": (v.get("created_at") or "")[:10], "platform": "youtube",
+             "creator": cname, "source": v.get("url")}
+        out.append((listed, k, w))
+    out.sort(key=lambda x: (x[0], x[2].get("date") or ""), reverse=False)
+    return [(k, w) for _, k, w in out]
+
+
 def candidates(malfoid_only):
     works = sync.load("works")["works"]
     creators_by_id = {c["id"]: c for c in sync.load("creators")["creators"]}
@@ -82,15 +118,19 @@ def candidates(malfoid_only):
 
 
 def cmd_next(args):
-    rows, creators_by_id = candidates(args.malfoid_only)
+    if args.source == "mlists":
+        rows, creators_by_id = mlists_candidates(), {}
+    else:
+        rows, creators_by_id = candidates(args.malfoid_only)
     batch = rows[: args.size]
     today = datetime.date.today().isoformat()
+    tag = "mlists" if args.source == "mlists" else "batch"
     n = 1
-    while os.path.exists(os.path.join(sync.DATA, "batch-%s-%03d.md" % (today, n))):
+    while os.path.exists(os.path.join(sync.DATA, "%s-%s-%03d.md" % (tag, today, n))):
         n += 1
-    path = os.path.join(sync.DATA, "batch-%s-%03d.md" % (today, n))
+    path = os.path.join(sync.DATA, "%s-%s-%03d.md" % (tag, today, n))
     lines = [
-        "# Archive batch %d, %s" % (n, today),
+        "# %s batch %d, %s" % ("MalfoidLists" if tag == "mlists" else "Archive", n, today),
         "",
         "%d shown of %d unreviewed candidates%s. Record each row with key|decision|note "
         "(add, grey, reject, ignore, check)." % (len(batch), len(rows),
@@ -149,6 +189,8 @@ def main(argv=None):
     p = sub.add_parser("next")
     p.add_argument("--size", type=int, default=25)
     p.add_argument("--malfoid-only", action="store_true")
+    p.add_argument("--source", choices=["archive", "mlists"], default="archive",
+                   help="archive (default) or mlists: MalfoidLists videos, creators not in the index first")
     p.set_defaults(fn=cmd_next)
     p = sub.add_parser("record")
     p.add_argument("file")
