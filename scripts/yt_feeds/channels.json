@@ -217,11 +217,6 @@
       "name": "Arjake Tabugader"
     },
     {
-      "handle": "channel/UCSudk-hFy7pKFbucyrgF-SQ",
-      "channel_id": "UCSudk-hFy7pKFbucyrgF-SQ",
-      "name": "Arnev"
-    },
-    {
       "handle": "channel/UCSpPepSFFMWNu4sP6eIDKTg",
       "channel_id": "UCSpPepSFFMWNu4sP6eIDKTg",
       "name": "Arquivos do Distrito 12"
@@ -415,6 +410,11 @@
       "handle": "channel/UCiqM-7Fu4C-V2Bb2ikY6_eg",
       "channel_id": "UCiqM-7Fu4C-V2Bb2ikY6_eg",
       "name": "Centravio Studios"
+    },
+    {
+      "handle": "channel/UCSudk-hFy7pKFbucyrgF-SQ",
+      "channel_id": "UCSudk-hFy7pKFbucyrgF-SQ",
+      "name": "channel/UCSudk-hFy7pKFbucyrgF-SQ"
     },
     {
       "handle": "channel/UC4SM5lIM2Da2FHFa3jfuybw",
@@ -625,6 +625,11 @@
       "handle": "@draconiaonrecord",
       "channel_id": "UCeKrFWrAsRnypKE0eHw8P2g",
       "name": "Draconia Malfoy"
+    },
+    {
+      "handle": "channel/UC5nmhLzbvgLyJYqWwpn0Txw",
+      "channel_id": "UC5nmhLzbvgLyJYqWwpn0Txw",
+      "name": "Draconia Malfoy Stories"
     },
     {
       "handle": "@draconiapool",
