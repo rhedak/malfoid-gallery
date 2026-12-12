@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-12",
-  "count": 4418,
+  "count": 4419,
   "greylisted_count": 712,
   "works": [
     {
@@ -73,6 +73,32 @@
         "chat",
         "companion",
         "interactive"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "game-malfoid-year-one",
+      "title": "Malfoid: Year One (interactive visual novel)",
+      "kinds": [
+        "game"
+      ],
+      "creator": "rhedak",
+      "first_name": "Draconia",
+      "url": "https://rhedak.github.io/anime_ai_companion-packs/play/malfoid-year1/",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "Free interactive visual novel retelling Harry's first year with Draconia Malfoy. Play it in your browser by picking choices, or connect your own AI to improvise. Same engine as the Draconia chat demo.",
+      "tags": [
+        "game",
+        "visual-novel",
+        "interactive",
+        "story",
+        "philosophers-stone"
       ],
       "length": "unknown",
       "format": "other",
