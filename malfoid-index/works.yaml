@@ -44142,3 +44142,25 @@ works:
     added: 2026-12-12
     summary: "A Malfoid video on YouTube by Ken."
     tags: ["video", "youtube"]
+  - id: "video-yt-4cvNYrD4NtI"
+    title: "A Christmas of Our Own"
+    first_name: ""
+    kind: video
+    creator: "Lorelight Films"
+    url: "https://www.youtube.com/watch?v=4cvNYrD4NtI"
+    embed: "https://www.youtube.com/watch?v=4cvNYrD4NtI"
+    language: "English"
+    added: 2026-12-12
+    summary: "A Malfoid video on YouTube by Lorelight Films."
+    tags: ["video", "youtube"]
+  - id: "video-yt-IH4Th3se2Gs"
+    title: "[Draconia's Pensieve] A Christmas of Our Own"
+    first_name: ""
+    kind: video
+    creator: "Lorelight Films"
+    url: "https://www.youtube.com/watch?v=IH4Th3se2Gs"
+    embed: "https://www.youtube.com/watch?v=IH4Th3se2Gs"
+    language: "English"
+    added: 2026-12-12
+    summary: "A Malfoid video on YouTube by Lorelight Films."
+    tags: ["video", "youtube"]

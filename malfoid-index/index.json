@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-12",
-  "count": 4416,
+  "count": 4418,
   "greylisted_count": 712,
   "works": [
     {
@@ -132643,6 +132643,52 @@
       "language": "English",
       "added": "2026-12-12",
       "summary": "A Malfoid video on YouTube by Ken.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-4cvNYrD4NtI",
+      "title": "A Christmas of Our Own",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Lorelight Films",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=4cvNYrD4NtI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Lorelight Films.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-IH4Th3se2Gs",
+      "title": "[Draconia's Pensieve] A Christmas of Our Own",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Lorelight Films",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=IH4Th3se2Gs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Lorelight Films.",
       "tags": [
         "video",
         "youtube"
