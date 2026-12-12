@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-11",
-  "count": 4411,
+  "latest_added": "2026-12-12",
+  "count": 4416,
   "greylisted_count": 712,
   "works": [
     {
@@ -132535,6 +132535,121 @@
           "also": []
         }
       ],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-rNP-0-UBrng",
+      "title": "She’d Rather Die Than Admit She’s Obsessed With Him / Malfoy x Potter",
+      "kinds": [
+        "video"
+      ],
+      "creator": "VRHS EDIT",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=rNP-0-UBrng",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by VRHS EDIT.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-uVfhawHwJMk",
+      "title": "Malfoid 02 - I will force it out of your head",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Resonanc-IA",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=uVfhawHwJMk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Resonanc-IA.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-kfmyYUXbVhg",
+      "title": "Malfoid 04 - Summer of 1995 Part 1",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Resonanc-IA",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=kfmyYUXbVhg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Resonanc-IA.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-kTJSi6OgAq8",
+      "title": "Cestlavie -  I L O V E Y O U (Official Music Video) / Draconia Malfoy — Potter POV",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Cestlavie",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=kTJSi6OgAq8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Cestlavie.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-hndmummyiPQ",
+      "title": "Escape with Her: Part III / She Said Goodnight / Draconia Malfoy × Harry Potter / AI Fan Film",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Ken",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=hndmummyiPQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Ken.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
       "items": [],
       "greylisted": false
     },
