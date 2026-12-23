@@ -650,7 +650,7 @@ entries:
     input: "input/2026-11-06-advent-23.yaml"
     image: "images/2026-11-06-advent-23.jpg"
     planned: 2026-12-23
-    posted:
+    posted: {date: 2026-12-23, x: "https://x.com/rhedak1/status/2135495278455316639"}
   - id: "2026-11-06-advent-24"
     title: "Advent day 24: Christmas Eve gift grand finale"
     created: 2026-11-06
@@ -832,7 +832,7 @@ entries:
     input: "input/2026-12-01-31days-23.yaml"
     image: "images/2026-12-01-31days-23.jpg"
     planned: 2026-12-23
-    posted:
+    posted: {date: 2026-12-23, x: "https://x.com/rhedak1/status/2135539319687545309"}
   - id: "2026-12-01-31days-24"
     title: "Day 24: Christmas Eve, sneaking a gift"
     created: 2026-12-01
