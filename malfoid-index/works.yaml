@@ -58,16 +58,16 @@ works:
     tags: [chat, companion, interactive]
   - id: "game-malfoid-year-one"
     order: 3.5
-    thumb: "https://rhedak.github.io/anime_ai_companion-packs/play/malfoid-year1/preview.jpg"
-    title: "Malfoid: Year One (interactive visual novel)"
+    thumb: "https://rhedak.github.io/anime_ai_companion-packs/malfoid/media/banner.jpg"
+    title: "Malfoid: Interactive Visual Novel"
     first_name: "Draconia"
     kind: game
     creator: "rhedak"
-    url: "https://rhedak.github.io/anime_ai_companion-packs/play/malfoid-year1/"
+    url: "https://rhedak.github.io/anime_ai_companion-packs/malfoid/"
     language: "English"
     added: 2026-12-12
-    summary: "Free interactive visual novel retelling Harry's first year with Draconia Malfoy. Play it in your browser by picking choices, or connect your own AI to improvise. Same engine as the Draconia chat demo."
-    tags: [game, visual-novel, interactive, story, philosophers-stone]
+    summary: "Free interactive visual novel retelling Harry's first four years with Draconia Malfoy. Play in your browser by picking choices and carry your save from year to year, or connect your own AI to improvise."
+    tags: [game, visual-novel, interactive, story, philosophers-stone, chamber-of-secrets, prisoner-of-azkaban, goblet-of-fire]
   - id: "fanfic-heirs-to-the-throne"
     thumb: "https://img.wattpad.com/cover/417831043-256-k404701.jpg"
     title: "Harry Potter: Heirs to the Throne"

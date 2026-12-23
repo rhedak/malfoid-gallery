@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-23",
-  "count": 4697,
+  "count": 4698,
   "greylisted_count": 715,
   "works": [
     {
@@ -82,23 +82,26 @@
     },
     {
       "id": "game-malfoid-year-one",
-      "title": "Malfoid: Year One (interactive visual novel)",
+      "title": "Malfoid: Interactive Visual Novel",
       "kinds": [
         "game"
       ],
       "creator": "rhedak",
       "first_name": "Draconia",
-      "url": "https://rhedak.github.io/anime_ai_companion-packs/play/malfoid-year1/",
+      "url": "https://rhedak.github.io/anime_ai_companion-packs/malfoid/",
       "also": [],
       "language": "English",
       "added": "2026-12-12",
-      "summary": "Free interactive visual novel retelling Harry's first year with Draconia Malfoy. Play it in your browser by picking choices, or connect your own AI to improvise. Same engine as the Draconia chat demo.",
+      "summary": "Free interactive visual novel retelling Harry's first four years with Draconia Malfoy. Play in your browser by picking choices and carry your save from year to year, or connect your own AI to improvise.",
       "tags": [
         "game",
         "visual-novel",
         "interactive",
         "story",
-        "philosophers-stone"
+        "philosophers-stone",
+        "chamber-of-secrets",
+        "prisoner-of-azkaban",
+        "goblet-of-fire"
       ],
       "length": "unknown",
       "format": "other",
@@ -7652,18 +7655,71 @@
         "fanfic"
       ],
       "creator": "ASKinloch",
-      "first_name": "",
+      "first_name": "Draconia",
       "url": "https://www.wattpad.com/story/419121177",
-      "also": [],
+      "also": [
+        "https://archiveofourown.org/works/97223346"
+      ],
       "language": "English",
       "added": "2026-11-09",
-      "summary": "Draconia Malfoy is told to befriend Harry Potter because he'll be useful. A first-year canon-adjacent rewrite with female Draco, a slow burn, and plot holes patched.",
+      "summary": "Book One of the Draconia series, complete. Draconia Malfoy is told to befriend Harry Potter because he'll be useful, and her father's plan doesn't go the way he expects. A canon-adjacent first-year rewrite, slow burn, with plot holes patched.",
       "tags": [
+        "series",
+        "hogwarts",
+        "rewrite",
+        "canondivergence",
+        "genderbend",
         "slowburn",
-        "first-year",
+        "drarry",
+        "comingofage",
+        "split-pov",
         "fix-it",
+        "first-year",
+        "complete",
         "wattpad",
-        "draconiamalfoid"
+        "ao3",
+        "draconiamalfoid",
+        "femdraco"
+      ],
+      "length": "novel",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "fanfic-harry-potter-and-the-serpents-heir",
+      "title": "Harry Potter and the Serpent's Heir",
+      "kinds": [
+        "fanfic"
+      ],
+      "creator": "ASKinloch",
+      "first_name": "Draconia",
+      "url": "https://www.wattpad.com/story/421786540",
+      "also": [
+        "https://archiveofourown.org/works/98430201"
+      ],
+      "language": "English",
+      "added": "2026-12-22",
+      "summary": "Book Two of the Draconia series, sequel to Harry Potter and the Useful Friend. Lucius Malfoy meant to plant an old diary on a Weasley girl, and it ended up with his own daughter instead. Ongoing.",
+      "tags": [
+        "series",
+        "hogwarts",
+        "rewrite",
+        "canondivergence",
+        "genderbend",
+        "slowburn",
+        "drarry",
+        "comingofage",
+        "split-pov",
+        "sequel",
+        "second-year",
+        "chamber-of-secrets",
+        "ongoing",
+        "wattpad",
+        "ao3",
+        "draconiamalfoid",
+        "femdraco"
       ],
       "length": "novel",
       "format": "other",
