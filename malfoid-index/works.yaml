@@ -2438,16 +2438,31 @@ works:
     summary: "A 5-video playlist of anime-style music videos of Female Draco Malfoy and Harry Potter, including One Last Goodbye and My Bad Girlfriend."
     tags: [playlist, music-video, anime, ai-generated]
   - id: "fanfic-harry-potter-and-the-useful-friend"
+    thumb: "https://64.media.tumblr.com/61cc631e79ab42fd80fc953af978cb3c/a8c6c202714801cb-8e/s1280x1920/cdaa3746f608e300e68509dcc983bed5336f6626.jpg"
     title: "Harry Potter and the Useful Friend"
-    first_name: ""
+    first_name: "Draconia"
     length: "novel"
     kind: fanfic
     creator: "ASKinloch"
     url: "https://www.wattpad.com/story/419121177"
+    also: ["https://archiveofourown.org/works/97223346"]
     language: "English"
     added: 2026-11-09
-    summary: "Draconia Malfoy is told to befriend Harry Potter because he'll be useful. A first-year canon-adjacent rewrite with female Draco, a slow burn, and plot holes patched."
-    tags: [slowburn, first-year, fix-it, wattpad, draconiamalfoid]
+    summary: "Book One of the Draconia series, complete. Draconia Malfoy is told to befriend Harry Potter because he'll be useful, and her father's plan doesn't go the way he expects. A canon-adjacent first-year rewrite, slow burn, with plot holes patched."
+    tags: [series, hogwarts, rewrite, canondivergence, genderbend, slowburn, drarry, comingofage, split-pov, fix-it, first-year, complete, wattpad, ao3, draconiamalfoid, femdraco]
+  - id: "fanfic-harry-potter-and-the-serpents-heir"
+    thumb: "https://64.media.tumblr.com/b98da4b77103b76c9929e7862f4a2d02/68f365d361782f6c-cb/s1280x1920/0955410a670ca698d9808bcf7c6e40209a7fd72d.jpg"
+    title: "Harry Potter and the Serpent's Heir"
+    first_name: "Draconia"
+    length: "novel"
+    kind: fanfic
+    creator: "ASKinloch"
+    url: "https://www.wattpad.com/story/421786540"
+    also: ["https://archiveofourown.org/works/98430201"]
+    language: "English"
+    added: 2026-12-22
+    summary: "Book Two of the Draconia series, sequel to Harry Potter and the Useful Friend. Lucius Malfoy meant to plant an old diary on a Weasley girl, and it ended up with his own daughter instead. Ongoing."
+    tags: [series, hogwarts, rewrite, canondivergence, genderbend, slowburn, drarry, comingofage, split-pov, sequel, second-year, chamber-of-secrets, ongoing, wattpad, ao3, draconiamalfoid, femdraco]
   - id: "creator-theexileddraco"
     title: "The Exiled Draco"
     first_name: "Draco"
