@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-23",
-  "count": 4698,
+  "latest_added": "2026-12-24",
+  "count": 4701,
   "greylisted_count": 715,
   "works": [
     {
@@ -139493,6 +139493,75 @@
       "also": [],
       "language": "English",
       "added": "2026-12-23",
+      "summary": "Malfoid video on YouTube by Raw AI Legends.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-2Zf_DboMDUg",
+      "title": "Dracilla Malfoy: Beyond the Spell Episode 3-3 #malfoid #malfoy #harrypotter #enemiestolovers #ai",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=2Zf_DboMDUg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-24",
+      "summary": "Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-xzujbGArS18",
+      "title": "Episode 11 | DRACONIA MALFOY | DnDMotion",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DnDMotion",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=xzujbGArS18",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-24",
+      "summary": "Malfoid video on YouTube by DnDMotion.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-nCaW0uM14dI",
+      "title": "Draconia Ep -  61",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Raw AI Legends",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=nCaW0uM14dI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-24",
       "summary": "Malfoid video on YouTube by Raw AI Legends.",
       "tags": [
         "video",
