@@ -657,7 +657,7 @@ entries:
     input: "input/2026-11-06-advent-24.yaml"
     image: "images/2026-11-06-advent-24.jpg"
     planned: 2026-12-24
-    posted:
+    posted: {date: 2026-12-24, x: "https://x.com/rhedak1/status/2135863362395472027"}
   - id: "2026-11-23-facepalm-1"
     title: "Facepalm"
     created: 2026-11-23
@@ -839,7 +839,7 @@ entries:
     input: "input/2026-12-01-31days-24.yaml"
     image: "images/2026-12-01-31days-24.jpg"
     planned: 2026-12-24
-    posted:
+    posted: {date: 2026-12-24, x: "https://x.com/rhedak1/status/2135895263961350465"}
   - id: "2026-12-01-31days-25"
     title: "Day 25: Christmas morning"
     created: 2026-12-01
