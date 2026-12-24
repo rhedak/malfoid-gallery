@@ -1316,3 +1316,9 @@ entries:
     image: "images/2026-12-19-pirate-1.webp"
     gallery_only: true
     posted:
+  - id: "2026-12-24-merry-christmas-1"
+    title: "Merry Christmas Santa Malfoid"
+    created: 2026-12-24
+    input: "input/2026-12-24-merry-christmas-1.yaml"
+    image: "images/2026-12-24-merry-christmas-1.jpg"
+    posted:
