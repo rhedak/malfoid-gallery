@@ -602,11 +602,6 @@
       "name": "Draconia Malfoid"
     },
     {
-      "handle": "@DraconiaMalfoid80",
-      "channel_id": "UCD7q3GVRinDjqAi4s5EFHXg",
-      "name": "Draconia Malfoid"
-    },
-    {
       "handle": "@DraconiaMalfoy-2026",
       "channel_id": "UC_AO6H69KNtARbJPx8GCMEg",
       "name": "Draconia Malfoy"
@@ -1275,6 +1270,11 @@
       "handle": "@Malfoid말포이TS",
       "channel_id": "UChKbeCxfoZS_oivQtbn7wVw",
       "name": "Malfoid (말포이TS)"
+    },
+    {
+      "handle": "@DraconiaMalfoid80",
+      "channel_id": "UCD7q3GVRinDjqAi4s5EFHXg",
+      "name": "Malfoid 80"
     },
     {
       "handle": "@MalfoidArchieve",
