@@ -792,11 +792,6 @@
       "name": "Fishy Brain"
     },
     {
-      "handle": "@fleaman12345",
-      "channel_id": "UCP9e5PaP5CNr1rGRbYmu4sA",
-      "name": "Flea Man"
-    },
-    {
       "handle": "@FoeHammer016",
       "channel_id": "UCPwg9OeF0pv7xmV0mOWTHqA",
       "name": "FoeHammer&#39;s Legacy"
@@ -1895,6 +1890,11 @@
       "handle": "@SioraCC",
       "channel_id": "UCF08h0LSnioFNEnbbsE7u2Q",
       "name": "SioraCC"
+    },
+    {
+      "handle": "@fleaman12345",
+      "channel_id": "UCP9e5PaP5CNr1rGRbYmu4sA",
+      "name": "Sir Flea"
     },
     {
       "handle": "channel/UCkE3MIu0tc9JqJ7gCn3ABrw",
