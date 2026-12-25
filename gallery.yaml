@@ -846,7 +846,7 @@ entries:
     input: "input/2026-12-01-31days-25.yaml"
     image: "images/2026-12-01-31days-25.jpg"
     planned: 2026-12-25
-    posted:
+    posted: {date: 2026-12-25, x: "https://x.com/rhedak1/status/2136252745535627364"}
   - id: "2026-12-01-31days-26"
     title: "Day 26: Holiday food coma"
     created: 2026-12-01
