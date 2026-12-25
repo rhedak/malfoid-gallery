@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-24",
-  "count": 4701,
+  "latest_added": "2026-12-25",
+  "count": 4707,
   "greylisted_count": 715,
   "works": [
     {
@@ -139563,6 +139563,144 @@
       "language": "English",
       "added": "2026-12-24",
       "summary": "Malfoid video on YouTube by Raw AI Legends.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-1nTfPNmWYIs",
+      "title": "Dracilla Malfoy: Beyond the Spell Christmas Eve #malfoid #malfoy #harrypotter #enemiestolovers #ai",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=1nTfPNmWYIs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-25",
+      "summary": "Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-TCFfaIHyF7o",
+      "title": "Draconia Ep - 59",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=TCFfaIHyF7o",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-25",
+      "summary": "Malfoid video on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-SmYgLHO86Ec",
+      "title": "Draconia Ep -  62",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Raw AI Legends",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=SmYgLHO86Ec",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-25",
+      "summary": "Malfoid video on YouTube by Raw AI Legends.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-St7vyBmw8q8",
+      "title": "1 Hour of Real-Life Malfoid 🐍 Live-Action AI Female Draco Malfoy (Ep. 10)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TOONER",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=St7vyBmw8q8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-25",
+      "summary": "Malfoid video on YouTube by TOONER.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-ChvrtgfgDGE",
+      "title": "✨ Malfoy Plays a Prank on Potter! 🪄😂 | A Magical Love Story 10 💜",
+      "kinds": [
+        "video"
+      ],
+      "creator": "IMΛL",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=ChvrtgfgDGE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-25",
+      "summary": "Malfoid video on YouTube by IMΛL.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-AZt2whzaLPU",
+      "title": "Malfoy ❤️ Harry's Christmas (Pt. 6)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MyLovePotter",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=AZt2whzaLPU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-25",
+      "summary": "Malfoid video on YouTube by MyLovePotter.",
       "tags": [
         "video",
         "youtube"
