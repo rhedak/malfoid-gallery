@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-25",
-  "count": 4707,
+  "latest_added": "2026-12-26",
+  "count": 4712,
   "greylisted_count": 715,
   "works": [
     {
@@ -139701,6 +139701,121 @@
       "language": "English",
       "added": "2026-12-25",
       "summary": "Malfoid video on YouTube by MyLovePotter.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-pnPs6ZUb0Zc",
+      "title": "Draconia Ep - 60",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=pnPs6ZUb0Zc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-26",
+      "summary": "Malfoid video on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-GG0cLHv-j_o",
+      "title": "Draconia Ep - 63",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Raw AI Legends",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=GG0cLHv-j_o",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-26",
+      "summary": "Malfoid video on YouTube by Raw AI Legends.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-DqDDOpImEN4",
+      "title": "Episode 12 | DRACONIA MALFOY | DnDMotion",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DnDMotion",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=DqDDOpImEN4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-26",
+      "summary": "Malfoid video on YouTube by DnDMotion.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-HugnwIpK7d8",
+      "title": "Draconia x Harry | Love Transcends Time | Lumus 03",
+      "kinds": [
+        "video"
+      ],
+      "creator": "NinStudios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=HugnwIpK7d8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-26",
+      "summary": "Malfoid video on YouTube by NinStudios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-fvK5xsJpgxI",
+      "title": "Dracilla Malfoy: Beyond the Spell Christmas Day #malfoid #malfoy #harrypotter #enemiestolovers #ai",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=fvK5xsJpgxI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-26",
+      "summary": "Malfoid video on YouTube by Astor Street Media.",
       "tags": [
         "video",
         "youtube"
