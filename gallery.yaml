@@ -853,7 +853,7 @@ entries:
     input: "input/2026-12-01-31days-26.yaml"
     image: "images/2026-12-01-31days-26.jpg"
     planned: 2026-12-26
-    posted:
+    posted: {date: 2026-12-26, x: "https://x.com/rhedak1/status/2136584190112203239"}
   - id: "2026-12-01-31days-27"
     title: "Day 27: Lazy holiday"
     created: 2026-12-01
