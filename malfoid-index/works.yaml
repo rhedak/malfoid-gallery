@@ -1934,6 +1934,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=NAZz8Hxh0pU", label: "Lumos Lumos Anime OVA ‘Break the Sky’ (ft. Catch Me If You Can) [Official Music Video]", also: ["https://malfoid.duckdns.org/video/Lumos%20Lumos%20%28ADayASMR%29/2026-11-20%20Lumos%20Lumos%20Anime%20OVA%20%E2%80%98Break%20the%20Sky%E2%80%99%20%28ft.%20Catch%20Me%20If%20You%20Can%29%20%5BOfficial%20Music%20Video%5D.mp4"]}
       - {url: "https://www.youtube.com/watch?v=M9j8JXWBggo", label: "Lumos Lumos Anime (ft. Cantis Cantis) [Official Music Video]", also: ["https://x.com/adayasmr/status/2124272684490174924", "https://malfoid.duckdns.org/video/Lumos%20Lumos%20%28ADayASMR%29/2026-11-21%20Lumos%20Lumos%20Anime%20%28ft.%20Cantis%20Cantis%29%20%5BOfficial%20Music%20Video%5D.mp4"]}
       - {url: "https://www.youtube.com/watch?v=2kkAbCir_XQ", label: "Lumos Lumos Multiverse 2 (ft. Ding Ding) [Music Video]", also: ["https://malfoid.duckdns.org/video/Lumos%20Lumos%20%28ADayASMR%29/2026-12-05%20Lumos%20Lumos%20Multiverse%202%20%28ft.%20Ding%20Ding%29%20%5BMusic%20Video%5D.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=cMNZnpNsqnE", label: "Lumos Lumos All Skills Part 2 (ft. Lily Emerald Spell)"}
     language: "English"
     added: 2026-11-09
     summary: "Makes songs and animations, including the Lumos Lumos anime series on YouTube."
