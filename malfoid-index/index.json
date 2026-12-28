@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-28",
-  "count": 4728,
+  "count": 4732,
   "greylisted_count": 715,
   "works": [
     {
@@ -4946,6 +4946,11 @@
           "also": [
             "https://malfoid.duckdns.org/music/zandran2/2026-12-26%20If%20He%20Smiles%2C%20Run.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=tJncDkyCtv4",
+          "label": "Just Come Home",
+          "also": []
         },
         {
           "url": "https://www.youtube.com/watch?v=IiesERbi-Yw",
@@ -140256,6 +140261,98 @@
       "language": "English",
       "added": "2026-12-28",
       "summary": "Malfoid video on YouTube by Sanctum_Studio_AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Yn_Mi_ZKFkQ",
+      "title": "Malfoid 🐍💚 Ep. 1 – First Meeting (Part 1) | Fan Anime",
+      "kinds": [
+        "video"
+      ],
+      "creator": "UpToNoGood",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Yn_Mi_ZKFkQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by UpToNoGood.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-BZT0RMO5jDk",
+      "title": "\"Her Face Is Missing!\" — Luna Vanished From Every Photo | Harry & Malfoy Episode 9",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MTP AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=BZT0RMO5jDk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by MTP AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-s3o0pzhaXnc",
+      "title": "\"He Knows Our Names!\" — The Stranger in the Photo | Harry & Malfoy Episode 10",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MTP AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=s3o0pzhaXnc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by MTP AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-vrQ0LhF6wcM",
+      "title": "Winter Holidays After the Yule Ball | Malfoid x Harry",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Draconia Malfoid",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=vrQ0LhF6wcM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by Draconia Malfoid.",
       "tags": [
         "video",
         "youtube"
