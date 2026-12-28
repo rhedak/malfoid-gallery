@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-28",
-  "count": 4732,
+  "count": 4742,
   "greylisted_count": 715,
   "works": [
     {
@@ -140353,6 +140353,236 @@
       "language": "English",
       "added": "2026-12-28",
       "summary": "Malfoid video on YouTube by Draconia Malfoid.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-gq2Vln40SoA",
+      "title": "Draconia Malfoy and the Boy Who Said No | EP1 full | HD 4k",
+      "kinds": [
+        "video"
+      ],
+      "creator": "VDC AIGC",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=gq2Vln40SoA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by VDC AIGC.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-b8idczV7uOU",
+      "title": "Draconia Malfoy and the Boy Who Said No | EP 2 full | foyege",
+      "kinds": [
+        "video"
+      ],
+      "creator": "VDC AIGC",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=b8idczV7uOU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by VDC AIGC.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-N6chmOTU5H8",
+      "title": "Foyege | draconia malfoy | ep3",
+      "kinds": [
+        "video"
+      ],
+      "creator": "VDC AIGC",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=N6chmOTU5H8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by VDC AIGC.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-SNOLD_DmQqs",
+      "title": "Foyege | Draconia malfoy | 드라코니아 말포이 | EP4 | FULL | HD 4K",
+      "kinds": [
+        "video"
+      ],
+      "creator": "VDC AIGC",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=SNOLD_DmQqs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by VDC AIGC.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-vgbbQ2CuFg4",
+      "title": "FOYEGE x VDC | Draconia Malfoy and the Boy Who Said No | 드라코니아 말포이와 거절한 소년 | FULL EP 5",
+      "kinds": [
+        "video"
+      ],
+      "creator": "VDC AIGC",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=vgbbQ2CuFg4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by VDC AIGC.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-e59HCa-UyB8",
+      "title": "FOYEGE x VDC | Draconia Malfoy and the Boy Who Said No | 드라코니아 말포이와 거절한 소년 | FULL EP 6",
+      "kinds": [
+        "video"
+      ],
+      "creator": "VDC AIGC",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=e59HCa-UyB8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by VDC AIGC.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-9sUE3XnuQ5I",
+      "title": "FOYEGE x VDC | Draconia Malfoy: three letter | EP7",
+      "kinds": [
+        "video"
+      ],
+      "creator": "VDC AIGC",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=9sUE3XnuQ5I",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by VDC AIGC.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-ZMe--3O9DX4",
+      "title": "\"I Was Wrong\" - Malfoid Music Video",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dekurot_AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=ZMe--3O9DX4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by Dekurot_AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Jt8YdoO-dKE",
+      "title": "\"The Other Half of the Tune\" - Malfoid Music Video",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dekurot_AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Jt8YdoO-dKE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by Dekurot_AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-NQmAORIZB6Y",
+      "title": "\"Tell Me What You Think\" - Malfoid Music Video",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dekurot_AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=NQmAORIZB6Y",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by Dekurot_AI.",
       "tags": [
         "video",
         "youtube"
