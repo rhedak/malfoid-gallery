@@ -1935,6 +1935,17 @@ works:
       - {url: "https://www.youtube.com/watch?v=M9j8JXWBggo", label: "Lumos Lumos Anime (ft. Cantis Cantis) [Official Music Video]", also: ["https://x.com/adayasmr/status/2124272684490174924", "https://malfoid.duckdns.org/video/Lumos%20Lumos%20%28ADayASMR%29/2026-11-21%20Lumos%20Lumos%20Anime%20%28ft.%20Cantis%20Cantis%29%20%5BOfficial%20Music%20Video%5D.mp4"]}
       - {url: "https://www.youtube.com/watch?v=2kkAbCir_XQ", label: "Lumos Lumos Multiverse 2 (ft. Ding Ding) [Music Video]", also: ["https://malfoid.duckdns.org/video/Lumos%20Lumos%20%28ADayASMR%29/2026-12-05%20Lumos%20Lumos%20Multiverse%202%20%28ft.%20Ding%20Ding%29%20%5BMusic%20Video%5D.mp4"]}
       - {url: "https://www.youtube.com/watch?v=cMNZnpNsqnE", label: "Lumos Lumos All Skills Part 2 (ft. Lily Emerald Spell)"}
+      - {url: "https://www.youtube.com/watch?v=18vQqTihbkI", label: "Lumos Lumos All Skills Part 1 (ft. Lily Emerald Spell)"}
+      - {url: "https://www.youtube.com/watch?v=1UkgIhIKH1E", label: "Lumos Lumos Anime OVA 2 (ft. Checkmate) [Music Video]"}
+      - {url: "https://www.youtube.com/watch?v=5rDDP_B_oWM", label: "Lumos Lumos Epilogue 3 (ft. I'm Always Watching Over You) [Music Video]"}
+      - {url: "https://www.youtube.com/watch?v=99n_1aMW80E", label: "Lumos Lumos “The Boy Who Stopped Running” (ft. One More Minute) [Music Video]"}
+      - {url: "https://www.youtube.com/watch?v=ObZR0Q8iugs", label: "Lumos Lumos Anime Season 2.5 “Rivalry” (ft. SHOOT) [Music Video]"}
+      - {url: "https://www.youtube.com/watch?v=VCLz3tJe9sU", label: "Lumos Lumos Anime Season 6.5 “Betrayal” (ft. Bookmark) [Music Video]"}
+      - {url: "https://www.youtube.com/watch?v=fFqxJW7Fnsg", label: "Lumos Lumos “The Girl Who Never Left His Side” (ft. Always Beside You) [Music Video]"}
+      - {url: "https://www.youtube.com/watch?v=i1Vmqcl4QaE", label: "Lumos Lumos Maxima Arc (ft. Lumos Lumos Maxima Ver.) [Music Video]"}
+      - {url: "https://www.youtube.com/watch?v=j4NZjlsqER4", label: "Lumos Lumos SP Insert Theme (ft. Fairy of my Heart) [Music Video]"}
+      - {url: "https://www.youtube.com/watch?v=jC7eWWa_l4I", label: "Lumos Lumos “The Hero Who Never Returned” (ft. 君だけがいない) [Music Video]"}
+      - {url: "https://www.youtube.com/watch?v=-ThujMygZ-w", label: "Lumos Lumos 「???」(ft. A Letter That Never Reached You (好きだった)) [Music Video]"}
     language: "English"
     added: 2026-11-09
     summary: "Makes songs and animations, including the Lumos Lumos anime series on YouTube."
