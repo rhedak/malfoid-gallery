@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-27",
-  "count": 4723,
+  "latest_added": "2026-12-28",
+  "count": 4728,
   "greylisted_count": 715,
   "works": [
     {
@@ -140143,6 +140143,121 @@
       "language": "English",
       "added": "2026-12-27",
       "summary": "Malfoid video on YouTube by Malfoid Films.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-OQhxoWoFTnM",
+      "title": "Draconia Ep -  65",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Raw AI Legends",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=OQhxoWoFTnM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by Raw AI Legends.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-mLPA8M4pdFs",
+      "title": "Draconia Ep - 62",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=mLPA8M4pdFs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-t2Xi6MsutPk",
+      "title": "Draconia x Harry | Love Transcends Time | Lumus 04",
+      "kinds": [
+        "video"
+      ],
+      "creator": "NinStudios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=t2Xi6MsutPk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by NinStudios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-z1UwytxM2fw",
+      "title": "Dracilla Malfoy: Beyond the Spell New Year’s Eve #malfoid #malfoy #harrypotter #enemiestolovers #ai",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=z1UwytxM2fw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-_DL78NW9JBI",
+      "title": "I Hope She Says Yes | Malfoid AI Fan Film EP-08",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Sanctum_Studio_AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=_DL78NW9JBI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-28",
+      "summary": "Malfoid video on YouTube by Sanctum_Studio_AI.",
       "tags": [
         "video",
         "youtube"
