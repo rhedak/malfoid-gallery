@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-28",
-  "count": 4742,
+  "count": 4743,
   "greylisted_count": 715,
   "works": [
     {
@@ -140586,6 +140586,33 @@
       "tags": [
         "video",
         "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-DuylL5yA44I",
+      "title": "Can I Do It Better Than HBO? I'm Rewriting Harry Potter",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Magpie Fanfic",
+      "first_name": "Draconia",
+      "url": "https://www.youtube.com/watch?v=DuylL5yA44I",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Magpie sets out to rewrite all seven Harry Potter books with Draconia Malfoy. Through illustrated comedy and dramatized narration, she introduces five rules for the rewrite and reimagines Harry and Draconia's first encounters at Madam Malkin's and aboard the Hogwarts Express.",
+      "tags": [
+        "video",
+        "youtube",
+        "fanfiction",
+        "comedy",
+        "audiobook",
+        "rewrite"
       ],
       "length": "unknown",
       "format": "other",
