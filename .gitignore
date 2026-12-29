@@ -16,3 +16,6 @@ scripts/archive_sync/data/
 .env.save
 .idea/
 docs/
+
+# Local preview server config (machine-specific paths)
+.claude/launch.json
