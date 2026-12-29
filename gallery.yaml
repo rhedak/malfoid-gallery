@@ -874,7 +874,7 @@ entries:
     input: "input/2026-12-01-31days-29.yaml"
     image: "images/2026-12-01-31days-29.jpg"
     planned: 2026-12-29
-    posted:
+    posted: {date: 2026-12-29, x: "https://x.com/rhedak1/status/2137679705679753691"}
   - id: "2026-12-01-31days-30"
     title: "Day 30: Holiday magic"
     created: 2026-12-01
