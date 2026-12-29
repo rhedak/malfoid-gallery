@@ -14,6 +14,14 @@
   var R = 80;            // ring radius
   var STROKE = 34;       // ring width
   var C = 2 * Math.PI * R;
+  // The three main names always get a slice. Of the others, only the TOP_OTHERS largest get their own
+  // slice; the rest are grouped into "Other", which expands in the list when clicked.
+  var TOP_OTHERS = 4;
+  var OTHER_NAME = "Other";
+  var OTHER_COLOR = "#64748b";
+  // Slices smaller than this share of the chart get no label on the pie (they stay in the list).
+  var LABEL_MIN = 0;
+  var otherOpen = false;
 
   // Whether the chart body is folded away. Remembered in this browser only (localStorage, no cookies).
   // Collapsing also clears a name filter (see the header click below).
@@ -112,7 +120,14 @@
       .filter(function (n) { return !MAIN.some(function (m) { return m.name === n; }); })
       .sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); })
       .map(function (n) { return { name: n, color: colorOf[n] || "#94a3b8", count: counts[n] }; });
-    return { slices: main.concat(others), unknown: unknown, named: named, total: total };
+    var shown = others.slice(0, TOP_OTHERS);
+    var rest = others.slice(TOP_OTHERS);
+    var slices = main.concat(shown);
+    if (rest.length) {
+      var restCount = rest.reduce(function (sum, s) { return sum + s.count; }, 0);
+      slices.push({ name: OTHER_NAME, color: OTHER_COLOR, count: restCount, isOther: true });
+    }
+    return { slices: slices, rest: rest, unknown: unknown, named: named, total: total };
   }
 
   // Build the labelled pie: one wedge per name, a leader line and a label for each, placed outside the pie.
@@ -141,11 +156,11 @@
       seg.style.stroke = "var(--panel, #121a17)";
       seg.style.strokeWidth = "1.5";
       var title = svgEl("title", {});
-      title.textContent = s.name + ": " + s.count + " (" + Math.round(frac * 100) + "%)";
+      title.textContent = s.name + ": " + s.count + " (" + (frac * 100).toFixed(1) + "%)";
       seg.appendChild(title);
       seg.addEventListener("click", function () { onPick(s.name); });
       svg.appendChild(seg);
-      marks.push({ s: s, frac: frac, mid: mid });
+      if (frac >= LABEL_MIN) marks.push({ s: s, frac: frac, mid: mid });
       angle = a2;
     });
 
@@ -187,26 +202,56 @@
     var t = tally(works);
     if (!t.named) return [el("p", "names-empty", "No works name her yet.")];
 
+    // A name filtered from inside "Other" keeps that group open, so the selected row stays visible.
+    if (selected && t.rest.some(function (s) { return s.name === selected; })) otherOpen = true;
+
+    // Clicking the "Other" slice or row opens and closes the list of hidden names; it never filters.
+    var pick = function (name) {
+      if (name === OTHER_NAME) { otherOpen = !otherOpen; draw(); }
+      else onPick(name);
+    };
+
     var out = [];
     var wrap = el("div", "names-wrap");
     var ring = el("div", "names-ring");
-    ring.appendChild(pie(t.slices, t.named, selected, onPick));
+    ring.appendChild(pie(t.slices, t.named, selected, pick));
     wrap.appendChild(ring);
 
     var list = el("ul", "names-legend");
     t.slices.forEach(function (s) {
       if (!s.count) return;
       var li = el("li");
-      var b = el("button", "names-row" + (selected === s.name ? " is-on" : ""));
+      var isOther = !!s.isOther;
+      var isOn = isOther ? t.rest.some(function (r) { return r.name === selected; }) : selected === s.name;
+      var b = el("button", "names-row" + (isOn ? " is-on" : ""));
       b.type = "button";
-      b.setAttribute("aria-pressed", String(selected === s.name));
+      b.setAttribute("aria-pressed", String(isOther ? otherOpen : selected === s.name));
       var sw = el("span", "names-swatch");
       sw.style.background = s.color;
       b.appendChild(sw);
-      b.appendChild(el("span", "names-name", s.name));
-      b.appendChild(el("span", "names-num", s.count + " · " + Math.round((s.count / t.named) * 100) + "%"));
-      b.addEventListener("click", function () { onPick(s.name); });
+      b.appendChild(el("span", "names-name", isOther ? OTHER_NAME + " (" + t.rest.length + " names) " + (otherOpen ? "▾" : "▸") : s.name));
+      b.appendChild(el("span", "names-num", s.count + " · " + ((s.count / t.named) * 100).toFixed(1) + "%"));
+      b.addEventListener("click", function () { pick(s.name); });
       li.appendChild(b);
+      if (isOther && otherOpen) {
+        li.className = "is-expanded";
+        var sub = el("ul", "names-sub");
+        t.rest.forEach(function (r) {
+          var sli = el("li");
+          var sb = el("button", "names-row names-sub-row" + (selected === r.name ? " is-on" : ""));
+          sb.type = "button";
+          sb.setAttribute("aria-pressed", String(selected === r.name));
+          var ssw = el("span", "names-swatch");
+          ssw.style.background = r.color;
+          sb.appendChild(ssw);
+          sb.appendChild(el("span", "names-name", r.name));
+          sb.appendChild(el("span", "names-num", r.count + " · " + ((r.count / t.named) * 100).toFixed(1) + "%"));
+          sb.addEventListener("click", function () { onPick(r.name); });
+          sli.appendChild(sb);
+          sub.appendChild(sli);
+        });
+        li.appendChild(sub);
+      }
       list.appendChild(li);
     });
     wrap.appendChild(list);
