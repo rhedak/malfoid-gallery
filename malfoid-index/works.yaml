@@ -47759,3 +47759,13 @@ works:
     added: 2026-12-27
     summary: "Magpie sets out to rewrite all seven Harry Potter books with Draconia Malfoy. Through illustrated comedy and dramatized narration, she introduces five rules for the rewrite and reimagines Harry and Draconia's first encounters at Madam Malkin's and aboard the Hogwarts Express."
     tags: ["video", "youtube", "fanfiction", "comedy", "audiobook", "rewrite"]
+  - id: "game-itch-malfoid-quest"
+    title: "Malfoid Quest"
+    first_name: ""
+    kind: game
+    creator: "Malfoid Quest"
+    url: "https://malfoidquest.itch.io/malfoid-quest"
+    language: "English"
+    added: 2026-12-30
+    summary: "Free point-and-click adventure on itch.io. Malfoid, a sharp-tongued witch stuck at Hogwarts over Christmas, explores the castle and learns spells. Fan-made; credits ADayASMR's Lumos Lumos."
+    tags: ["game", "point-and-click", "free"]

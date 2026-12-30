@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-28",
-  "count": 4743,
+  "latest_added": "2026-12-30",
+  "count": 4744,
   "greylisted_count": 715,
   "works": [
     {
@@ -140673,6 +140673,30 @@
         "comedy",
         "audiobook",
         "rewrite"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "game-itch-malfoid-quest",
+      "title": "Malfoid Quest",
+      "kinds": [
+        "game"
+      ],
+      "creator": "Malfoid Quest",
+      "first_name": "",
+      "url": "https://malfoidquest.itch.io/malfoid-quest",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-30",
+      "summary": "Free point-and-click adventure on itch.io. Malfoid, a sharp-tongued witch stuck at Hogwarts over Christmas, explores the castle and learns spells. Fan-made; credits ADayASMR's Lumos Lumos.",
+      "tags": [
+        "game",
+        "point-and-click",
+        "free"
       ],
       "length": "unknown",
       "format": "other",

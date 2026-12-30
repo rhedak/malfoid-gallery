@@ -12,11 +12,6 @@
       "name": "123Ravenq"
     },
     {
-      "handle": "@2SIDECINE",
-      "channel_id": "UCwa4-CiGkEzxfHDniP-EALQ",
-      "name": "2면극장"
-    },
-    {
       "handle": "channel/UC4xxP6ie8bAZ4-QH4Z8EaZA",
       "channel_id": "UC4xxP6ie8bAZ4-QH4Z8EaZA",
       "name": "3 Gen King"
@@ -55,11 +50,6 @@
       "handle": "@AEyeGamer",
       "channel_id": "UCUjK4q5i41KG7sRVDGChjzw",
       "name": "AEYE Gamer"
-    },
-    {
-      "handle": "@Nyro2019",
-      "channel_id": "UC14o1cy2Fo4SlE5FcGrAQGA",
-      "name": "AfAn • 21K"
     },
     {
       "handle": "@AIGlitchez",
@@ -1065,11 +1055,6 @@
       "handle": "channel/UCZJQQmcyWgv5VibB2by9EMg",
       "channel_id": "UCZJQQmcyWgv5VibB2by9EMg",
       "name": "JΛRØD."
-    },
-    {
-      "handle": "channel/UCCWi2hVlxOBBJx823emuB2g",
-      "channel_id": "UCCWi2hVlxOBBJx823emuB2g",
-      "name": "Kaltosa"
     },
     {
       "handle": "@kaosjammo",
@@ -2287,6 +2272,11 @@
       "name": "XCaliber"
     },
     {
+      "handle": "channel/UCCWi2hVlxOBBJx823emuB2g",
+      "channel_id": "UCCWi2hVlxOBBJx823emuB2g",
+      "name": "Xiua"
+    },
+    {
       "handle": "channel/UCneroKkyVZSy4gpMasPjuNA",
       "channel_id": "UCneroKkyVZSy4gpMasPjuNA",
       "name": "Xross Prime"
@@ -2397,6 +2387,11 @@
       "name": "시무룩 SIMURUK"
     },
     {
+      "handle": "@2SIDECINE",
+      "channel_id": "UCwa4-CiGkEzxfHDniP-EALQ",
+      "name": "오천동"
+    },
+    {
       "handle": "@KeHeng_AI",
       "channel_id": "UCvKXbAQAm-2NfzgzSVTQr6A",
       "name": "케헹"
@@ -2405,6 +2400,11 @@
       "handle": "@hotkey_shorts",
       "channel_id": "UC_kISc2dU-w2Gj71kCwuPIA",
       "name": "핫도그 영상 맛집"
+    },
+    {
+      "handle": "@Nyro2019",
+      "channel_id": "UC14o1cy2Fo4SlE5FcGrAQGA",
+      "name": "𝗡𝘆𝗿𝗼"
     }
   ]
 }
