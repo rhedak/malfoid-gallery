@@ -260,7 +260,8 @@ def build_index():
     styles = by_id(load("ideas/styles.yaml").get("styles"))
     videos = by_id(load("videos/videos.yaml"))
     days = {}
-    for plan_path in sorted(glob.glob(os.path.join(ROOT, "plan", "daily-malfoid-*.yaml"))):
+    plan_files = glob.glob(os.path.join(ROOT, "plan", "daily-malfoid-*.yaml")) + glob.glob(os.path.join(ROOT, "plan", "31-days-of-malfoid-*.yaml"))
+    for plan_path in sorted(plan_files):
         plan = load(os.path.relpath(plan_path, ROOT))
         for day in plan.get("days") or []:
             days[day["id"]] = dict(day, series=plan.get("series", "Daily Malfoid"))

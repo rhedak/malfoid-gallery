@@ -122,25 +122,28 @@
   function sortList(list) {
     var s = state.sort;
     if (s === "newest") {
-      // Daily Malfoid: today and past days first (newest day on top), then everything else as before,
-      // then future days at the very back (nearest day first).
+      // Daily entries (Daily Malfoid and #31DaysOfMalfoid) come first: today's day on top (every entry
+      // dated today, from either series), then past days newest first. Then everything else as before
+      // (newest created first). Future days go at the very back, nearest day first.
       var today = todayJst();
       var group = function (e) {
         var d = e.daily && e.daily.date;
-        return !d ? 1 : d <= today ? 0 : 2;
+        if (!d) return 2;
+        if (d === today) return 0;
+        return d < today ? 1 : 3;
       };
       return list.slice().sort(function (a, b) {
         var ga = group(a), gb = group(b);
         if (ga !== gb) return ga - gb;
-        if (ga === 0) return (b.daily.date > a.daily.date ? 1 : b.daily.date < a.daily.date ? -1 : 0) || b.order - a.order;
-        if (ga === 2) return (a.daily.date > b.daily.date ? 1 : a.daily.date < b.daily.date ? -1 : 0) || a.order - b.order;
+        if (ga === 0 || ga === 1) return (b.daily.date > a.daily.date ? 1 : b.daily.date < a.daily.date ? -1 : 0) || b.order - a.order;
+        if (ga === 3) return (a.daily.date > b.daily.date ? 1 : a.daily.date < b.daily.date ? -1 : 0) || a.order - b.order;
         return (b.created > a.created ? 1 : b.created < a.created ? -1 : 0) || b.order - a.order;
       });
     }
     return list.slice().sort(function (a, b) {
       if (s === "oldest") return a.order - b.order;
       if (s === "plan") {
-        var an = a.daily ? a.daily.n : 1e6, bn = b.daily ? b.daily.n : 1e6;
+        var an = a.daily && a.daily.n != null ? a.daily.n : 1e6, bn = b.daily && b.daily.n != null ? b.daily.n : 1e6;
         return an - bn || a.order - b.order;
       }
       return (b.created > a.created ? 1 : b.created < a.created ? -1 : 0) || b.order - a.order;
@@ -225,7 +228,7 @@
       if (e.guest) node.classList.add("guest");
       var b = [];
       if (e.guest) b.push('<span class="badge guest">Guest</span>');
-      if (e.daily) b.push('<span class="badge num">#' + e.daily.n + "</span>");
+      if (e.daily && e.daily.n != null) b.push('<span class="badge num">#' + e.daily.n + "</span>");
       if (e.media === "video") b.push('<span class="badge video">▶ Clip</span>');
       if (e.media === "animation") { b.push('<span class="badge video">▶ Anim</span>'); node.dataset.anim = e.image; }
       if (e.status === "posted") b.push('<span class="badge posted">Posted</span>');
