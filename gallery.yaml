@@ -888,7 +888,7 @@ entries:
     input: "input/2026-12-01-31days-31.yaml"
     image: "images/2026-12-01-31days-31.jpg"
     planned: 2026-12-31
-    posted:
+    posted: {date: 2026-12-31, x: "https://x.com/rhedak1/status/2138424091363479810"}
   - id: "2027-01-01-hatsumode-1"
     title: "Daily Malfoid 53: Hatsumode at the New Year shrine"
     created: 2026-12-15
