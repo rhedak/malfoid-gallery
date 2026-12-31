@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-30",
-  "count": 4744,
+  "latest_added": "2026-12-31",
+  "count": 4747,
   "greylisted_count": 715,
   "works": [
     {
@@ -140697,6 +140697,75 @@
         "game",
         "point-and-click",
         "free"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-agwy3AYihGA",
+      "title": "Draconia Malfoy | Part 12: Beneath Blackmore | Malfoid | Harry | Enemies to Lovers | Fantasy Romance",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Vellume Studios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=agwy3AYihGA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-31",
+      "summary": "A Malfoid video on YouTube by Vellume Studios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-0JqNSDBsnr8",
+      "title": "Dracilla Malfoy: Beyond the Spell Episode 4-3 #malfoid #malfoy #harrypotter #enemiestolovers #ai",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=0JqNSDBsnr8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-31",
+      "summary": "A Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-X33ERdr4cjo",
+      "title": "Malfoid | Draconia's Feelings | Special Episode Finale!",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TheClaymoreSword",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=X33ERdr4cjo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-31",
+      "summary": "A Malfoid video on YouTube by TheClaymoreSword.",
+      "tags": [
+        "video",
+        "youtube"
       ],
       "length": "unknown",
       "format": "other",
