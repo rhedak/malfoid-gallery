@@ -902,7 +902,7 @@ entries:
     input: "input/2027-01-02-village-inn-1.yaml"
     image: "images/2027-01-02-village-inn-1.jpg"
     planned: 2027-01-02
-    posted:
+    posted: {date: 2027-01-02, x: "https://x.com/rhedak1/status/2139128763325780285"}
   - id: "2027-01-03-cafe-snow-1"
     title: "Daily Malfoid 55: Winter: watching the snow from a cafe window"
     created: 2026-12-15
