@@ -47802,3 +47802,25 @@ works:
     added: 2026-12-31
     summary: "A Malfoid video on YouTube by TheClaymoreSword."
     tags: ["video", "youtube"]
+  - id: "video-yt-VmQheDHacJU"
+    title: "Draconia Malfoy | Part 13: The Uninvited Guest | Malfoid | Harry | Enemies to Lovers | Romance"
+    first_name: ""
+    kind: video
+    creator: "Vellume Studios"
+    url: "https://www.youtube.com/watch?v=VmQheDHacJU"
+    embed: "https://www.youtube.com/watch?v=VmQheDHacJU"
+    language: "English"
+    added: 2027-01-01
+    summary: "A Malfoid video on YouTube by Vellume Studios."
+    tags: ["video", "youtube"]
+  - id: "video-yt-wsjo1sQGdSQ"
+    title: "Draconia Malfoy & Harry Potter | Every Night I Dream of You (4K Lyric Music Video)"
+    first_name: ""
+    kind: video
+    creator: "Vinca Labs and MadMax"
+    url: "https://www.youtube.com/watch?v=wsjo1sQGdSQ"
+    embed: "https://www.youtube.com/watch?v=wsjo1sQGdSQ"
+    language: "English"
+    added: 2027-01-01
+    summary: "A Malfoid music video on YouTube by Vinca Labs and MadMax, with English lyrics."
+    tags: ["video", "youtube", "music"]

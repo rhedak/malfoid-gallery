@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-31",
-  "count": 4747,
+  "latest_added": "2027-01-01",
+  "count": 4749,
   "greylisted_count": 715,
   "works": [
     {
@@ -140766,6 +140766,53 @@
       "tags": [
         "video",
         "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VmQheDHacJU",
+      "title": "Draconia Malfoy | Part 13: The Uninvited Guest | Malfoid | Harry | Enemies to Lovers | Romance",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Vellume Studios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VmQheDHacJU",
+      "also": [],
+      "language": "English",
+      "added": "2027-01-01",
+      "summary": "A Malfoid video on YouTube by Vellume Studios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-wsjo1sQGdSQ",
+      "title": "Draconia Malfoy & Harry Potter | Every Night I Dream of You (4K Lyric Music Video)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Vinca Labs and MadMax",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=wsjo1sQGdSQ",
+      "also": [],
+      "language": "English",
+      "added": "2027-01-01",
+      "summary": "A Malfoid music video on YouTube by Vinca Labs and MadMax, with English lyrics.",
+      "tags": [
+        "video",
+        "youtube",
+        "music"
       ],
       "length": "unknown",
       "format": "other",
