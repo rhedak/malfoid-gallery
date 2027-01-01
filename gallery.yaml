@@ -895,7 +895,7 @@ entries:
     input: "input/2027-01-01-hatsumode-1.yaml"
     image: "images/2027-01-01-hatsumode-1.jpg"
     planned: 2027-01-01
-    posted:
+    posted: {date: 2027-01-01, x: "https://x.com/rhedak1/status/2138782059808293319"}
   - id: "2027-01-02-village-inn-1"
     title: "Daily Malfoid 54: Winter: warming up at the village inn"
     created: 2026-12-15
